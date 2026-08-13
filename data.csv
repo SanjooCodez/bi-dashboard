@@ -1,0 +1,13 @@
+Date,Region,Category,Revenue,ActiveUsers,ChurnPct,Orders
+2026-01-01,North,Electronics,12500,420,3.2,98
+2026-01-02,South,Furniture,9800,310,4.1,75
+2026-01-03,East,Clothing,14200,510,2.8,130
+2026-01-04,West,Electronics,18750,620,2.4,145
+2026-01-05,North,Furniture,11300,390,3.6,82
+2026-01-06,South,Clothing,15600,540,2.9,140
+2026-01-07,East,Electronics,20800,710,2.1,170
+2026-01-08,West,Furniture,13250,440,3.4,95
+2026-01-09,North,Clothing,17400,590,2.7,150
+2026-01-10,South,Electronics,22500,760,1.9,185
+2026-01-11,East,Furniture,10450,350,4.0,78
+2026-01-12,West,Clothing,19300,670,2.2,160
